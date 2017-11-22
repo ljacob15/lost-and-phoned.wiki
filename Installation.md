@@ -1,3 +1,5 @@
+Todo: explain how to set up Twilio account, Google developer project, and how to connect the server to the internet using ngrok or a domain.
+
 Linux:
 
 1. Install MySQL 5.7 using these instructions: https://dev.mysql.com/doc/refman/5.7/en/linux-installation.html
