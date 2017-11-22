@@ -1,4 +1,4 @@
-Todo: explain how to set up Twilio account, Google developer project, and how to connect the server to the internet using ngrok or a domain.
+Todo: Explain how to set up Twilio account, Google developer project, and how to connect the server to the internet using ngrok or a domain. Explain how to generate an app.secret_key
 
 Linux:
 
